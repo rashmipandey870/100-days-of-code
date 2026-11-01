@@ -2,9 +2,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![100 Days Completed](https://img.shields.io/badge/100%20Days-Completed%20%E2%9C%85-brightgreen)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-175%2B-orange)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-200%2B-orange)
 
-A structured collection of 175+ Data Structures and Algorithms problems solved through continuous daily practice while preparing for technical software engineering interviews, mastering core algorithmic patterns, and building strong problem-solving fundamentals.
+A structured collection of 200+ Data Structures and Algorithms problems solved through continuous daily practice while preparing for technical software engineering interviews, mastering core algorithmic patterns, and building strong problem-solving fundamentals.
 
 ---
 
@@ -224,3 +224,28 @@ Real-world engines built in **Java** applying core Data Structures and Algorithm
 | Day 173 | Trees | [Binary Tree Cameras Greedy DFS](./day-173-trees) | Completed ✅ |
 | Day 174 | Dynamic Programming | [Shortest Common Supersequence](./day-174-dynamic-programming) | Completed ✅ |
 | Day 175 | Graphs | [Critical Connections in a Network Tarjan Bridges](./day-175-graphs) | Completed ✅ |
+| Day 176 | Graphs | [Alien Dictionary Topological Sort](./day-176-graphs) | Completed ✅ |
+| Day 177 | Sliding Window | [Sliding Window Maximum Monotonic Deque](./day-177-sliding-window) | Completed ✅ |
+| Day 178 | Binary Search | [Median of Two Sorted Arrays](./day-178-binary-search) | Completed ✅ |
+| Day 179 | Heaps | [Merge k Sorted Lists](./day-179-heaps) | Completed ✅ |
+| Day 180 | Trees | [Binary Tree Maximum Path Sum](./day-180-trees) | Completed ✅ |
+| Day 181 | Trees | [Serialize and Deserialize Binary Tree](./day-181-trees) | Completed ✅ |
+| Day 182 | Sliding Window | [Minimum Window Substring](./day-182-sliding-window) | Completed ✅ |
+| Day 183 | Graphs | [Course Schedule II Kahn\'s Algorithm](./day-183-graphs) | Completed ✅ |
+| Day 184 | Graphs | [Word Ladder II Shortest Paths](./day-184-graphs) | Completed ✅ |
+| Day 185 | Dynamic Programming | [Edit Distance Levenshtein](./day-185-dynamic-programming) | Completed ✅ |
+| Day 186 | Dynamic Programming | [Longest Increasing Path in a Matrix](./day-186-dynamic-programming) | Completed ✅ |
+| Day 187 | Dynamic Programming | [Russian Doll Envelopes LIS](./day-187-dynamic-programming) | Completed ✅ |
+| Day 188 | Design | [LRU Cache O(1) Operations](./day-188-design) | Completed ✅ |
+| Day 189 | Design | [LFU Cache O(1) Operations](./day-189-design) | Completed ✅ |
+| Day 190 | Stack | [Maximum Frequency Stack](./day-190-stack) | Completed ✅ |
+| Day 191 | Trie | [Design Search Autocomplete System](./day-191-trie) | Completed ✅ |
+| Day 192 | Heaps | [Trapping Rain Water II 2D Min-Heap](./day-192-heaps) | Completed ✅ |
+| Day 193 | Dynamic Programming | [Frog Jump Stones DP](./day-193-dynamic-programming) | Completed ✅ |
+| Day 194 | Binary Indexed Tree | [Range Sum Query 2D Mutable 2D Fenwick](./day-194-binary-indexed-tree) | Completed ✅ |
+| Day 195 | Divide & Conquer | [Count of Smaller Numbers After Self Merge Sort](./day-195-divide-and-conquer) | Completed ✅ |
+| Day 196 | Backtracking | [N-Queens II Bitmask Optimization](./day-196-backtracking) | Completed ✅ |
+| Day 197 | Dynamic Programming | [Word Break II Sentence Partitions](./day-197-dynamic-programming) | Completed ✅ |
+| Day 198 | BFS | [Remove Invalid Parentheses](./day-198-bfs) | Completed ✅ |
+| Day 199 | Greedy | [Reorganize String Max-Heap](./day-199-greedy) | Completed ✅ |
+| Day 200 | Backtracking | [Sudoku Solver Constraint Propagation](./day-200-backtracking) | Completed ✅ |

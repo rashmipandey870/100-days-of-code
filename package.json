@@ -1,0 +1,11 @@
+{
+  "name": "100-days-of-code",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "100 Days of Code - Data Structures & Algorithms Problem Solving",
+  "scripts": {
+    "test": "echo \"Run node day-xxx/test.js directly\""
+  },
+  "author": "Rashmi Pandey",
+  "license": "MIT"
+}
