@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![100 Days Completed](https://img.shields.io/badge/100%20Days-Completed%20%E2%9C%85-brightgreen)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-200%2B-orange)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-201%2B-orange)
 
 A structured collection of 200+ Data Structures and Algorithms problems solved through continuous daily practice while preparing for technical software engineering interviews, mastering core algorithmic patterns, and building strong problem-solving fundamentals.
 
@@ -249,3 +249,4 @@ Real-world engines built in **Java** applying core Data Structures and Algorithm
 | Day 198 | BFS | [Remove Invalid Parentheses](./day-198-bfs) | Completed ✅ |
 | Day 199 | Greedy | [Reorganize String Max-Heap](./day-199-greedy) | Completed ✅ |
 | Day 200 | Backtracking | [Sudoku Solver Constraint Propagation](./day-200-backtracking) | Completed ✅ |
+| Day 201 | Heaps / Sliding Window | [Sliding Window Median Dual Heaps](./day-201-sliding-window-median) | Completed ✅ |
