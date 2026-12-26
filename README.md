@@ -2,9 +2,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![100 Days Completed](https://img.shields.io/badge/100%20Days-Completed%20%E2%9C%85-brightgreen)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-201%2B-orange)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-273%2B-orange)
 
-A structured collection of 200+ Data Structures and Algorithms problems solved through continuous daily practice while preparing for technical software engineering interviews, mastering core algorithmic patterns, and building strong problem-solving fundamentals.
+A structured collection of 273+ Data Structures and Algorithms problems solved through continuous daily practice while preparing for technical software engineering interviews, mastering core algorithmic patterns, and building strong problem-solving fundamentals.
 
 ---
 
@@ -250,3 +250,75 @@ Real-world engines built in **Java** applying core Data Structures and Algorithm
 | Day 199 | Greedy | [Reorganize String Max-Heap](./day-199-greedy) | Completed ✅ |
 | Day 200 | Backtracking | [Sudoku Solver Constraint Propagation](./day-200-backtracking) | Completed ✅ |
 | Day 201 | Heaps / Sliding Window | [Sliding Window Median Dual Heaps](./day-201-sliding-window-median) | Completed ✅ |
+| Day 202 | Greedy / Heaps | [Course Schedule III Max Courses](./day-202-graphs) | Completed ✅ |
+| Day 203 | Dynamic Programming | [Burst Balloons Interval DP](./day-203-dynamic-programming) | Completed ✅ |
+| Day 204 | Graphs / Bitmask BFS | [Shortest Path to Get All Keys](./day-204-graphs) | Completed ✅ |
+| Day 205 | Dynamic Programming | [Distinct Subsequences Count](./day-205-dynamic-programming) | Completed ✅ |
+| Day 206 | Binary Search on Answer | [Split Array Largest Sum](./day-206-binary-search) | Completed ✅ |
+| Day 207 | Graphs / Bellman-Ford | [Cheapest Flights Within K Stops](./day-207-graphs) | Completed ✅ |
+| Day 208 | Trees / Inorder DFS | [Recover Binary Search Tree](./day-208-trees) | Completed ✅ |
+| Day 209 | Stack | [Basic Calculator II Expression](./day-209-stack) | Completed ✅ |
+| Day 210 | Trie / Backtracking | [Word Search II Trie Backtracking](./day-210-trie) | Completed ✅ |
+| Day 211 | Dynamic Programming | [Interleaving String](./day-211-dynamic-programming) | Completed ✅ |
+| Day 212 | Graphs / BFS | [Bus Routes Minimum Buses](./day-212-graphs) | Completed ✅ |
+| Day 213 | Greedy | [Candy Distribution Two-Pass](./day-213-greedy) | Completed ✅ |
+| Day 214 | Sliding Window | [Subarrays with K Different Integers](./day-214-sliding-window) | Completed ✅ |
+| Day 215 | Dynamic Programming | [Wildcard Matching](./day-215-dynamic-programming) | Completed ✅ |
+| Day 216 | Graphs / Topological Trim | [Minimum Height Trees](./day-216-graphs) | Completed ✅ |
+| Day 217 | Trees / BFS + Sorting | [Vertical Order Traversal of Binary Tree](./day-217-trees) | Completed ✅ |
+| Day 218 | Heaps / Greedy | [IPO Maximize Capital](./day-218-heaps) | Completed ✅ |
+| Day 219 | Bit Manipulation | [Single Number III Two Uniques](./day-219-bit-manipulation) | Completed ✅ |
+| Day 220 | Dynamic Programming | [Dungeon Game Min Initial HP](./day-220-dynamic-programming) | Completed ✅ |
+| Day 221 | Graphs / Disjoint Set | [Redundant Connection Union Find](./day-221-graphs) | Completed ✅ |
+| Day 222 | Dynamic Programming | [Target Sum Ways](./day-222-dynamic-programming) | Completed ✅ |
+| Day 223 | Dynamic Programming | [Partition Equal Subset Sum](./day-223-dynamic-programming) | Completed ✅ |
+| Day 224 | Graphs / Dijkstra | [Network Delay Time Dijkstra](./day-224-graphs) | Completed ✅ |
+| Day 225 | Graphs / Union Find | [Accounts Merge Union Find](./day-225-graphs) | Completed ✅ |
+| Day 226 | Dynamic Programming | [Longest Palindromic Subsequence](./day-226-dynamic-programming) | Completed ✅ |
+| Day 227 | Stack / Greedy | [Remove K Digits Monotonic Stack](./day-227-stack) | Completed ✅ |
+| Day 228 | Binary Search | [Capacity To Ship Packages Within D Days](./day-228-binary-search) | Completed ✅ |
+| Day 229 | Sliding Window | [Minimum Size Subarray Sum](./day-229-sliding-window) | Completed ✅ |
+| Day 230 | Trees / Prefix Sum | [Path Sum III Prefix Sum](./day-230-trees) | Completed ✅ |
+| Day 231 | Trees / Morris | [Flatten Binary Tree to Linked List](./day-231-trees) | Completed ✅ |
+| Day 232 | Trees / Recursion | [Construct Binary Tree Preorder Postorder](./day-232-trees) | Completed ✅ |
+| Day 233 | Binary Search | [Find Peak Element](./day-233-binary-search) | Completed ✅ |
+| Day 234 | Binary Search | [Find First and Last Position](./day-234-binary-search) | Completed ✅ |
+| Day 235 | Arrays / Prefix Sum | [Subarray Sum Equals K](./day-235-arrays) | Completed ✅ |
+| Day 236 | Arrays / Two Pointers | [Next Permutation Lexicographical](./day-236-arrays) | Completed ✅ |
+| Day 237 | Arrays / Cyclic Sort | [First Missing Positive](./day-237-arrays) | Completed ✅ |
+| Day 238 | Arrays / Intervals | [Merge Intervals Optimal](./day-238-arrays) | Completed ✅ |
+| Day 239 | Arrays / Intervals | [Insert Interval Linear](./day-239-arrays) | Completed ✅ |
+| Day 240 | Linked List | [Reverse Nodes in k-Group](./day-240-linked-list) | Completed ✅ |
+| Day 241 | Linked List / Hashing | [Copy List with Random Pointer](./day-241-linked-list) | Completed ✅ |
+| Day 242 | Linked List / Divide & Conquer | [Sort List Merge Sort](./day-242-linked-list) | Completed ✅ |
+| Day 243 | Heaps / Quickselect | [K Closest Points to Origin](./day-243-heaps) | Completed ✅ |
+| Day 244 | Heaps / Hashing | [Top K Frequent Words](./day-244-heaps) | Completed ✅ |
+| Day 245 | Heaps | [Find K Pairs with Smallest Sums](./day-245-heaps) | Completed ✅ |
+| Day 246 | Graphs / Multi-Source DFS | [Pacific Atlantic Water Flow](./day-246-graphs) | Completed ✅ |
+| Day 247 | Graphs / Boundary DFS | [Surrounded Regions Capture](./day-247-graphs) | Completed ✅ |
+| Day 248 | Graphs / 2-Coloring BFS | [Is Graph Bipartite](./day-248-graphs) | Completed ✅ |
+| Day 249 | Graphs / 3-Color DFS | [Find Eventual Safe States](./day-249-graphs) | Completed ✅ |
+| Day 250 | Dynamic Programming | [Triangle Minimum Path Sum](./day-250-dynamic-programming) | Completed ✅ |
+| Day 251 | Dynamic Programming | [Minimum Path Sum Grid](./day-251-dynamic-programming) | Completed ✅ |
+| Day 252 | Dynamic Programming | [Unique Paths II Obstacles](./day-252-dynamic-programming) | Completed ✅ |
+| Day 253 | Dynamic Programming | [Ones and Zeroes 0-1 Knapsack](./day-253-dynamic-programming) | Completed ✅ |
+| Day 254 | Dynamic Programming | [Perfect Squares Min Count](./day-254-dynamic-programming) | Completed ✅ |
+| Day 255 | Dynamic Programming | [Delete and Earn](./day-255-dynamic-programming) | Completed ✅ |
+| Day 256 | Math & Geometry | [Rotate Image 90 Degrees](./day-256-math-geometry) | Completed ✅ |
+| Day 257 | Math & Geometry | [Spiral Matrix Traversal](./day-257-math-geometry) | Completed ✅ |
+| Day 258 | Math & Geometry | [Set Matrix Zeroes In-Place](./day-258-math-geometry) | Completed ✅ |
+| Day 259 | Trie / Design | [Implement Trie Prefix Tree](./day-259-design) | Completed ✅ |
+| Day 260 | Trie / DFS | [Design Add and Search Words](./day-260-design) | Completed ✅ |
+| Day 261 | Design / Stack | [Min Stack Constant Time](./day-261-design) | Completed ✅ |
+| Day 262 | Design / Hashing | [Insert Delete GetRandom O1](./day-262-design) | Completed ✅ |
+| Day 263 | Two Pointers | [3Sum Closest Target](./day-263-two-pointers) | Completed ✅ |
+| Day 264 | Two Pointers | [4Sum Quadruplets](./day-264-two-pointers) | Completed ✅ |
+| Day 265 | Sliding Window | [Max Consecutive Ones III](./day-265-sliding-window) | Completed ✅ |
+| Day 266 | Sliding Window | [Permutation in String](./day-266-sliding-window) | Completed ✅ |
+| Day 267 | Sliding Window | [Find All Anagrams in a String](./day-267-sliding-window) | Completed ✅ |
+| Day 268 | Trees / BFS | [Binary Tree Zigzag Level Order](./day-268-trees) | Completed ✅ |
+| Day 269 | Trees / Graph BFS | [All Nodes Distance K in Binary Tree](./day-269-trees) | Completed ✅ |
+| Day 270 | Trees / DFS | [Diameter of Binary Tree](./day-270-trees) | Completed ✅ |
+| Day 271 | Bit Manipulation / DP | [Counting Bits DP](./day-271-bit-manipulation) | Completed ✅ |
+| Day 272 | Bit Manipulation | [Subsets Bitmask Generation](./day-272-bit-manipulation) | Completed ✅ |
+| Day 273 | Stack | [Evaluate Reverse Polish Notation](./day-273-stack) | Completed ✅ |
